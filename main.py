@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apakah semua air sama? — one-line answer for the make.fun bounty.
+"""Apakah semua air sama? — one-line answer for the make.fun bounty (v2).
 
 Writes the entry to /output/entry.txt and self-checks the gate:
 UTF-8 text, 1-140 characters, a single non-blank line.
@@ -10,10 +10,11 @@ import sys
 
 # The entry: one line, in Indonesian (the task's language, and the
 # judge is briefed as a witty Indonesian comedy judge).
-# The joke: same H2O everywhere — only the price changes, escalating
-# from warung to restaurant to airplane, a price gap every Indonesian
-# recognises instantly. The "why" is the price, not the water.
-ENTRY = "Ya \u2014 sama-sama H\u2082O, yang beda cuma harganya: di warung Rp3 ribu, di restoran Rp30 ribu, di pesawat Rp50 ribu."
+# The joke: same H2O, different fate — galon water is drunk, rainwater
+# is caught in a bucket, tears are held back. Three everyday Indonesian
+# waters, three verbs in parallel, and the punchline is that only
+# their "nasib" (fate) differs. Fresh angle vs v1's price ladder.
+ENTRY = "Tidak \u2014 air galon diminum, air hujan ditadah, air mata ditahan: sama-sama H\u2082O, cuma nasibnya yang beda-beda."
 
 
 def main() -> int:
